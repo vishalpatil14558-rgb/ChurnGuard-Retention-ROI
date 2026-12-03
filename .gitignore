@@ -1,0 +1,56 @@
+﻿@{Name=app.py; Length=25451; LastWriteTime@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.streamlit/secrets.toml
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
+@=}
+@{Name=offer_profitability.py; Length=1360; LastWriteTime@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.streamlit/secrets.toml
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
+@=}
+@{Name=roi_ui.py; Length=3519; LastWriteTime@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.streamlit/secrets.toml
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
+@=}
+@{Name=README.md; Length=756; LastWriteTime@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.streamlit/secrets.toml
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
+@=}
